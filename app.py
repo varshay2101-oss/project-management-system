@@ -1,4 +1,5 @@
 print("Welcome to Project Management System")
 
-def greet():
-    return "Hello User"
+def add_task():
+    task = input("Enter task: ")
+    return f"Task added: {task}"
